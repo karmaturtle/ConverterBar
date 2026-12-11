@@ -3,8 +3,13 @@
 A tiny native macOS menu bar app for mm ⇄ cm ⇄ in conversions, made for 3D printing.
 Apple Silicon, macOS 14 or later. Follows light and dark mode.
 
-Shared as-is with no support. Fork it, change it, point Claude at it (see
-[CLAUDE.md](CLAUDE.md)) and make it yours.
+> [!WARNING]
+> **No support. Use at your own risk.**
+> I built this for myself and I'm sharing it as-is. I don't take bug reports,
+> feature requests or pull requests, and I won't answer questions about it
+> (Issues are turned off). If you want it to work differently, fork it and change
+> it: [CLAUDE.md](CLAUDE.md) gives Claude Code everything it needs to pick up the
+> project. MIT licensed, no warranty. See [LICENSE](LICENSE).
 
 ## Install
 
